@@ -1,0 +1,5 @@
+﻿fastapi
+uvicorn[standard]
+cohere
+pydantic
+python-dotenv  # 这个库(hajimi 也有)能让应用自动从 .env 文件加载环境变量
